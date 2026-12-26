@@ -636,6 +636,8 @@ section {
 
 .teaching-list li .tag {
     margin-left: 0.5rem;
+    white-space: nowrap;
+    display: inline-block;
     vertical-align: middle;
     font-size: 0.7rem;
 }
@@ -647,6 +649,52 @@ section {
     display: flex;
     flex-direction: column;
     gap: var(--space-md);
+}
+
+.pub-theme + .pub-theme {
+    margin-top: var(--space-xl, 3rem);
+}
+
+.pub-theme-title {
+    font-size: 1.6rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: var(--space-md);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.pub-theme-title::before {
+    content: '';
+    display: inline-block;
+    width: 4px;
+    height: 1.5rem;
+    border-radius: 2px;
+    background: var(--gradient-primary);
+    flex-shrink: 0;
+}
+
+.cv-item {
+    padding: var(--space-md) var(--space-lg);
+    transition: background var(--transition-normal);
+}
+
+.cv-item h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 0.35rem;
+}
+
+.cv-item h3:last-child {
+    margin-bottom: 0;
+}
+
+.cv-item-detail {
+    color: var(--text-muted);
+    font-size: 0.95rem;
 }
 
 .publication-item {
@@ -1156,7 +1204,8 @@ button.social-link {
         grid-template-columns: 1fr;
     }
 
-    .video-series-title {
+    .video-series-title,
+    .pub-theme-title {
         font-size: 1.3rem;
     }
 
